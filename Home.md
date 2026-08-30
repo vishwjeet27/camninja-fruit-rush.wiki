@@ -10,11 +10,11 @@
 
 ## 🧭 Wiki Documentation Index
 
-1. **[[Architecture and Design]]**: High-level system architecture, state machines, and pipeline flowcharts.
-2. **[[Vision and Gestures]]**: MediaPipe HandLandmarker, One-Euro adaptive filtering, and active tracking zone geometry.
-3. **[[Physics and Collision Math]]**: Continuous Collision Detection (CCD), parabolic gravity formulas, and slice impulse physics.
-4. **[[Mobile and Android Deployment]]**: HTML5/WebGL canvas engine, Web Audio synthesis, and Capacitor Android APK compilation.
-5. **[[Audio Synthesis Engine]]**: Procedural sound generation via NumPy and Web Audio API.
+1. **[[Architecture-and-Design]]**: High-level system architecture, state machines, and pipeline flowcharts.
+2. **[[Vision-and-Gestures]]**: MediaPipe HandLandmarker, One-Euro adaptive filtering, and active tracking zone geometry.
+3. **[[Physics-and-Collision-Math]]**: Continuous Collision Detection (CCD), parabolic gravity formulas, and slice impulse physics.
+4. **[[Mobile-and-Android-Deployment]]**: HTML5/WebGL canvas engine, Web Audio synthesis, and Capacitor Android APK compilation.
+5. **[[Audio-Synthesis-Engine]]**: Procedural sound generation via NumPy and Web Audio API.
 
 ---
 
